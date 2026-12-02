@@ -33,9 +33,6 @@
     </a>
   </p>
 
-  <blockquote>
-    <p>«ملاحظة: رابط GitHub يصبح فعالاً بعد نشر ملف APK ضمن الإصدارات (Releases).»</p>
-  </blockquote>
 
   <hr>
 
